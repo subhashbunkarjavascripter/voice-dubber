@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai-whisper
+deep-translator
+gTTS
+python-multipart
+coqui-tts 
+requests
